@@ -30,7 +30,7 @@
 - Dükkân, karakterler ve harita resim dosyası olmadan kodla çizildi, sesler de kodla üretildi
 
 ## Durum
-Geliştirme sürüyor. Hedef App Store, ardından Google Play.
+Geliştirme sürüyor, iOS ve Android çıktıları alınabiliyor. Hedef App Store, ardından Google Play.
 
 ## Haklar
 © 2026 Salih123434. Tüm hakları saklıdır. Oyunun kodu gizlidir. Buradaki görseller ve yazılar izinsiz kullanılamaz.
