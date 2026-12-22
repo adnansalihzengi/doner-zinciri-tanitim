@@ -33,4 +33,4 @@
 Geliştirme sürüyor, iOS ve Android çıktıları alınabiliyor. Hedef App Store, ardından Google Play.
 
 ## Haklar
-© 2026 Salih123434. Tüm hakları saklıdır. Oyunun kodu gizlidir. Buradaki görseller ve yazılar izinsiz kullanılamaz.
+© 2026 Adnan Salih Zengi. Tüm hakları saklıdır. Oyunun kodu gizlidir. Buradaki görseller ve yazılar izinsiz kullanılamaz.
