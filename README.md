@@ -6,6 +6,10 @@
 
 **In English:** Döner Zinciri is a mobile tycoon game about growing a single döner shop into a chain across 12 Istanbul districts. Built with Unity 6, C# and UI Toolkit. The game is in Turkish and still in development. The source code is private; this page only presents the game.
 
+## Oynanış
+
+![Kepenk açma, servis, döner kesme, harita ve şubeler](docs/oynanis.gif)
+
 ## Oyunda neler var
 - **12 semt:** her birinin müşterisi, kirası ve alım gücü farklı
 - **Rakip zincirler:** semtlere girer, fiyat kırar, satın alınabilir
